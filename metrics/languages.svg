@@ -111,14 +111,14 @@ a { color: #22E6FF !important; }
         </div>
       </div>
 
-<pre><div class="stdin"><span class="ps1-path">xavifortes@metrics</span>:<span class="ps1-location">~</span>$ locale</div><div class="stdout"><b>RUST        </b> [##########          ] 46.32%
-<b>C++         </b> [######              ] 28.64%
-<b>PYTHON      </b> [##                  ] 7.53 %
-<b>OBJECTIVE-C++</b> [##                  ] 6.37 %
-<b>C           </b> [#                   ] 4.03 %
-<b>JAVA        </b> [#                   ] 3.87 %
-<b>VUE         </b> [#                   ] 1.66 %
-<b>JAVASCRIPT  </b> [#                   ] 1.58 %
+<pre><div class="stdin"><span class="ps1-path">xavifortes@metrics</span>:<span class="ps1-location">~</span>$ locale</div><div class="stdout"><b>C++         </b> [###########         ] 51.76%
+<b>PYTHON      </b> [###                 ] 13.02%
+<b>OBJECTIVE-C++</b> [###                 ] 11.50%
+<b>C           </b> [##                  ] 7.28 %
+<b>JAVA        </b> [##                  ] 7.00 %
+<b>RUST        </b> [#                   ] 4.00 %
+<b>VUE         </b> [#                   ] 3.00 %
+<b>JAVASCRIPT  </b> [#                   ] 2.45 %
 </div>
 
 </pre>
